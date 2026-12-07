@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红色一片A | 绯野空间·品牌官方站</title>
+<meta name="description" content="红色一片A是绯野空间旗下的红调美学品牌，围绕红色一片A的视觉策展、色彩咨询与城市展厅体验，呈现可信赖的红色生活提案。" />
+<meta name="theme-color" content="#b3122b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "红色一片A",
+  "alternateName": "绯野空间",
+  "description": "红色一片A围绕红色美学展开视觉策展、色彩咨询与城市展厅体验，提供红色一片A系列生活提案。",
+  "url": "https://example.com/hongse-yipian-a",
+  "slogan": "让红色一片A成为日常的一束光",
+  "foundingDate": "2018",
+  "areaServed": "中国大陆",
+  "sameAs": ["https://example.com/hongse-yipian-a/news"]
+}
+</script>
+<style>
+  :root{
+    --red:#b3122b;
+    --red-deep:#7c0c1e;
+    --red-soft:#f3d9dc;
+    --red-wash:#fbf1f2;
+    --ink:#241a1c;
+    --ink-soft:#5a4c4f;
+    --line:#e6d6d8;
+    --gold:#c99a4b;
+    --paper:#fffaf9;
+    --shadow:0 10px 30px rgba(124,12,30,.10);
+    --radius:16px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--red-deep);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--red);text-decoration:underline}
+  h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;letter-spacing:.01em}
+  h1{font-size:clamp(1.9rem,4.6vw,3.1rem)}
+  h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+  h3{font-size:clamp(1.1rem,1.9vw,1.35rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+  .skip{position:absolute;left:-999px;top:0;background:var(--red);color:#fff;padding:.6rem 1rem;z-index:200}
+  .skip:focus{left:1rem;top:1rem}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,250,249,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:var(--red-deep);font-size:1.12rem;letter-spacing:.04em}
+  .logo .dot{width:14px;height:14px;border-radius:4px;background:linear-gradient(135deg,var(--red),var(--red-deep));box-shadow:0 0 0 4px var(--red-soft)}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.main a{display:block;padding:.5rem .78rem;border-radius:999px;color:var(--ink-soft);font-size:.95rem;transition:.2s}
+  nav.main a:hover,nav.main a:focus-visible{background:var(--red-wash);color:var(--red-deep);text-decoration:none}
+  .nav-toggle{display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--red-deep);cursor:pointer}
+  .nav-toggle:focus-visible{outline:3px solid var(--red-soft)}
+  .cta-btn{display:inline-block;background:linear-gradient(135deg,var(--red),var(--red-deep));color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-weight:600;font-size:.92rem;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+  .cta-btn:hover,.cta-btn:focus-visible{color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(179,18,43,.28)}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:
+      radial-gradient(1100px 460px at 82% -10%,rgba(179,18,43,.20),transparent 62%),
+      radial-gradient(700px 380px at 8% 110%,rgba(201,154,75,.18),transparent 60%),
+      linear-gradient(180deg,#fff7f6,#fdf1f2);}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;padding:3.4rem 0 3.8rem}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--red-deep);font-size:.82rem;font-weight:700;padding:.32rem .85rem;border-radius:999px;letter-spacing:.08em;margin-bottom:1rem}
+  .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+  .hero h1 span{color:var(--red);position:relative}
+  .hero h1 span::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:var(--red-soft);z-index:-1;border-radius:4px}
+  .hero p.lead{font-size:clamp(1rem,1.4vw,1.14rem);color:var(--ink-soft);max-width:36em}
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+  .ghost-btn{display:inline-block;padding:.58rem 1.15rem;border-radius:999px;border:1.5px solid var(--red);color:var(--red-deep);font-weight:600;font-size:.92rem;background:#fff;cursor:pointer;transition:.2s}
+  .ghost-btn:hover,.ghost-btn:focus-visible{background:var(--red-wash);text-decoration:none;color:var(--red-deep)}
+  .hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 26px 60px rgba(124,12,30,.22)}
+  .hero-figure img{aspect-ratio:4/3.4;object-fit:cover;width:100%}
+  .hero-badge{position:absolute;left:1rem;bottom:1rem;background:rgba(255,250,249,.95);border:1px solid var(--line);border-radius:14px;padding:.7rem 1rem;font-size:.84rem;line-height:1.5;color:var(--ink-soft)}
+  .hero-badge strong{display:block;color:var(--red-deep);font-size:1rem}
+  .hero-stats{display:flex;gap:2.2rem;margin-top:2rem;flex-wrap:wrap}
+  .hero-stats div strong{display:block;font-size:1.6rem;color:var(--red);line-height:1.2}
+  .hero-stats div span{font-size:.86rem;color:var(--ink-soft)}
+
+  /* 通用 section */
+  section{padding:3.6rem 0}
+  .sec-head{max-width:44em;margin-bottom:2rem}
+  .sec-head .kicker{color:var(--gold);font-weight:800;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;display:block;margin-bottom:.4rem}
+  .sec-head p{color:var(--ink-soft)}
+  .alt{background:linear-gradient(180deg,#fff,#fbf1f2)}
+
+  /* 关于 / 主张 */
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+  .about-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+  .about-figure img{aspect-ratio:5/4;object-fit:cover}
+  .fact-list{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.7rem}
+  .fact-list li{display:flex;gap:.7rem;align-items:flex-start;color:var(--ink-soft);font-size:.96rem}
+  .fact-list li::before{content:"◆";color:var(--red);font-size:.7rem;line-height:2}
+
+  /* 服务 / 板块卡片 */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.5rem;box-shadow:0 2px 0 rgba(124,12,30,.02);transition:transform .25s,box-shadow .25s,border-color .25s}
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--red-soft)}
+  .card .num{font-family:Georgia,serif;font-size:1.5rem;color:var(--red-soft);font-weight:700}
+  .card h3{margin-top:.3rem}
+  .card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+  .card .tagline{display:inline-block;margin-top:1rem;font-size:.8rem;color:var(--red-deep);background:var(--red-wash);border-radius:999px;padding:.2rem .7rem}
+
+  /* 筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center}
+  .filter-bar .label{font-size:.86rem;color:var(--ink-soft);margin-right:.3rem}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s}
+  .chip:hover{border-color:var(--red);color:var(--red-deep)}
+  .chip[aria-pressed="true"],.chip.active{background:var(--red);border-color:var(--red);color:#fff}
+  .chip:focus-visible{outline:3px solid var(--red-soft);outline-offset:2px}
+  .search-box{display:flex;gap:.5rem;margin-left:auto}
+  .search-box input{border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;min-width:12rem;background:#fff;color:var(--ink)}
+  .search-box input:focus-visible{outline:3px solid var(--red-soft);border-color:var(--red)}
+
+  /* 作品 / 项目网格 */
+  .gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .gal-item{position:relative;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+  .gal-item:hover,.gal-item:focus-within{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .gal-item img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+  .gal-item:hover img{transform:scale(1.04)}
+  .gal-body{padding:1rem 1.1rem 1.2rem}
+  .gal-body h3{font-size:1.05rem;margin-bottom:.3rem}
+  .gal-body p{font-size:.88rem;color:var(--ink-soft);margin:0}
+  .gal-meta{font-size:.78rem;color:var(--gold);font-weight:700;letter-spacing:.06em;margin-bottom:.35rem;display:block}
+  .empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:var(--red-wash);border-radius:var(--radius)}
+  .empty-tip.show{display:block}
+
+  /* 专题 / 时间线 */
+  .timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px solid var(--red-soft)}
+  .tl-item{position:relative;padding:0 0 1.7rem 1.2rem}
+  .tl-item::before{content:"";position:absolute;left:-1.96rem;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--red-soft)}
+  .tl-item time{font-size:.8rem;font-weight:800;color:var(--gold);letter-spacing:.08em}
+  .tl-item h3{font-size:1.08rem;margin:.15rem 0 .3rem}
+  .tl-item p{font-size:.94rem;color:var(--ink-soft);margin:0}
+
+  /* 互动区 */
+  .interact{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+  .quote-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+  .quote-card blockquote{margin:0 0 1rem;font-size:1.02rem;color:var(--ink);border-left:4px solid var(--red);padding-left:1rem}
+  .quote-card cite{font-style:normal;font-size:.86rem;color:var(--ink-soft)}
+  .action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+  .act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1rem;font-size:.9rem;cursor:pointer;color:var(--ink-soft);transition:.2s;display:inline-flex;align-items:center;gap:.4rem}
+  .act:hover{border-color:var(--red);color:var(--red-deep)}
+  .act:focus-visible{outline:3px solid var(--red-soft);outline-offset:2px}
+  .act.liked{background:var(--red);border-color:var(--red);color:#fff}
+  .act.saved{background:var(--gold);border-color:var(--gold);color:#fff}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.8rem;max-width:56em}
+  .faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .faq summary{list-style:none;cursor:pointer;padding:1rem 1.2rem;font-weight:700;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"＋";color:var(--red);font-weight:800;transition:transform .25s}
+  .faq[open] summary::after{content:"－"}
+  .faq summary:focus-visible{outline:3px solid var(--red-soft);outline-offset:-3px}
+  .faq p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.94rem}
+
+  /* 联系 / 投稿 */
+  .contact{background:linear-gradient(135deg,var(--red-deep),var(--red));color:#fff;border-radius:22px;padding:2.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;box-shadow:0 24px 50px rgba(124,12,30,.28)}
+  .contact h2{color:#fff}
+  .contact p{color:#ffe9ec;margin-bottom:.6rem}
+  .contact .cta-btn{background:#fff;color:var(--red-deep)}
+  .contact .cta-btn:hover{box-shadow:0 10px 24px rgba(0,0,0,.25)}
+  .contact-note{font-size:.82rem;color:#ffd5db}
+
+  /* 页脚 */
+  footer.site{background:#251316;color:#e9dcde;padding:2.8rem 0 1.6rem;margin-top:3rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  footer.site h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  footer.site a{color:#f0c9cf}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;color:#c9aeb4;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+  /* 回到顶部 */
+  #toTop{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--red);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(179,18,43,.4);opacity:0;pointer-events:none;transition:.25s;z-index:90}
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:focus-visible{outline:3px solid var(--red-soft)}
+
+  /* Toast */
+  #toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:#251316;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;max-width:88vw;text-align:center}
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 弹窗 */
+  .modal-mask{position:fixed;inset:0;background:rgba(37,19,22,.55);display:none;align-items:center;justify-content:center;z-index:400;padding:1rem}
+  .modal-mask.open{display:flex}
+  .modal{background:#fff;border-radius:18px;padding:1.8rem;max-width:460px;width:100%;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+  .modal h3{margin-top:0;color:var(--red-deep)}
+  .modal .field{margin-bottom:.9rem}
+  .modal label{display:block;font-size:.85rem;font-weight:700;margin-bottom:.3rem;color:var(--ink-soft)}
+  .modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font:inherit;font-size:.92rem}
+  .modal input:focus-visible,.modal textarea:focus-visible{outline:3px solid var(--red-soft);border-color:var(--red)}
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem}
+
+  @media (max-width:1024px){
+    .cards,.gal-grid{grid-template-columns:repeat(2,1fr)}
+    .hero-grid,.about-grid,.interact,.contact{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow)}
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:0}
+    nav.main a{padding:.7rem .5rem;border-radius:8px;font-size:1rem}
+    .navbar .cta-btn{display:none}
+    .hero-grid{padding:2.2rem 0 2.6rem;gap:1.6rem}
+    .cards,.gal-grid{grid-template-columns:1fr}
+    .search-box{margin-left:0;width:100%}
+    .search-box input{flex:1}
+    .contact{padding:1.8rem}
+    .foot-grid{grid-template-columns:1fr}
+    section{padding:2.6rem 0}
+    .hero-stats{gap:1.4rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="红色一片A 首页"><span class="dot" aria-hidden="true"></span>红色一片A</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌主张</a></li>
+        <li><a href="#services">红色服务</a></li>
+        <li><a href="#works">红色作品</a></li>
+        <li><a href="#story">红色纪事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作入口</a></li>
+      </ul>
+    </nav>
+    <button class="cta-btn" type="button" data-open-submit>预约观展</button>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">绯野空间 · 红调美学品牌</span>
+        <h1 id="hero-title">红色一片A</h1>
+        <p class="lead">红色一片A是一种把红色放回日常的主张：不喧哗，却始终在场。我们用策展、色彩咨询与城市展厅，把一整个系列的红，安放在客厅、衣橱与街角，让每一次停留都有温度。</p>
+        <div class="hero-cta">
+          <a class="cta-btn" href="#works">查看红色作品</a>
+          <a class="ghost-btn" href="#services">了解服务方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2018</strong><span>红色一片A品牌启程</span></div>
+          <div><strong>36</strong><span>城市红色主题策展</span></div>
+          <div><strong>12万+</strong><span>到访过的红色访客</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1100&q=80" alt="红色一片A主题展厅中红色织物与暖光交织的场景" loading="eager" width="1100" height="940">
+        <figcaption class="hero-badge"><strong>红色一片A · 年度主题展</strong>绯色日常，正在巡展中</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About the Brand</span>
+        <h2 id="about-title">红色一片A，从一块布开始的品牌叙事</h2>
+        <p>绯野空间创立红色一片A的起点，是一间不足二十平方米的布料工作室。我们把不同明度、不同织法、不同光泽的红铺满一整面墙，第一次意识到：红色并不只有一种情绪。红色一片A由此成为一个持续生长的样本库，记录红色的层次、触感与场景。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>红色一片A并不售卖单一色号，而是提供一整套与红相处的方法。我们为住宅、买手店、文化空间提供红色专项策展与配色方案，也把研究成果沉淀为红色一片A系列织物、纸品与家居小物。每一种红都经过实景光线下反复校准，确保白天与夜晚都稳妥耐看。</p>
+          <p>在红色一片A的语境里，红色不是节庆专属，也不是危险信号，而是慢慢进入生活的暖调。我们坚持小批量制作，与长三角与珠三角的织造工坊长期协作，保留手感的差异，也保留一处不完美的余地。</p>
+          <ul class="fact-list">
+            <li>红色一片A · 色彩研究：每年发布一组红调观察，记录城市与居所中的红。</li>
+            <li>红色一片A · 空间策展：从单面墙到整层展厅，提供可落地的红色叙事方案。</li>
+            <li>红色一片A · 生活器物：织物、纸品、香氛与小型家具，强调耐看与耐用。</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=900&q=80" alt="红色一片A工作室内的红色织样与色彩卡片排布" loading="lazy" width="900" height="720">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="alt" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Services</span>
+        <h2 id="services-title">红色一片A的三种落地方式</h2>
+        <p>无论是一面墙、一间店，还是一整个系列的织物，红色一片A都从理解使用者的日常开始。以下三项服务可按需组合，也可单独启动。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>红色一片A · 空间配色</h3>
+          <p>上门勘测光线与材质基础，给出从墙面、软装到照明的一体化红色方案。我们会测试至少三组红调，标注在不同时段下的观感差异，避免“白天好看、夜里失真”的常见问题。</p>
+          <span class="tagline">适用于住宅与小型商业空间</span>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>红色一片A · 主题策展</h3>
+          <p>围绕品牌故事策划红色主题展陈，包含动线、灯光、展签与互动节点。我们曾为书店、茶室与独立买手店完成红色一片A专题展览，让颜色成为可被阅读的内容。</p>
+          <span class="tagline">适用于文化空间与品牌活动</span>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>红色一片A · 织物定制</h3>
+          <p>从纱线、密度到后整理，与织造工坊共同开发专属红色布料。提供小批量打样与手感确认服务，确保红色一片A系列织物在耐用度与触感之间取得平衡。</p>
+          <span class="tagline">适用于产品线与周边开发</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Selected Works</span>
+        <h2 id="works-title">红色一片A作品选：被使用过的红</h2>
+        <p>这些项目记录了红色一片A在不同场景里的样子。你可以按类型筛选，也可以直接搜索项目名或关键词，查看最接近你需求的那一个。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <span class="label">按类型：</span>
+        <button class="chip active" type="button" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-cat="space" aria-pressed="false">空间</button>
+        <button class="chip" type="button" data-cat="fabric" aria-pressed="false">织物</button>
+        <button class="chip" type="button" data-cat="exhibit" aria-pressed="false">策展</button>
+        <div class="search-box">
+          <label for="workSearch" class="label" style="position:absolute;left:-999px">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索作品或关键词…" autocomplete="off">
+        </div>
+      </div>
+      <div class="gal-grid" id="workGrid">
+        <article class="gal-item" data-cat="space" data-keywords="客厅 红色一片A 住宅 暖光">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="红色一片A住宅客厅项目中的红色沙发与奶油色墙面" loading="lazy" width="800" height="600">
+          <div class="gal-body">
+            <span class="gal-meta">空间 · 住宅</span>
+            <h3>南向客厅的红色一片A</h3>
+            <p>用一块绛红沙发确立视觉重心，其余留白，让午后阳光成为主角。</p>
+          </div>
+        </article>
+        <article class="gal-item" data-cat="exhibit" data-keywords="书店 展陈 红色一片A 巡展">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="红色一片A书店巡展的红色展架与阅读区" loading="lazy" width="800" height="600">
+          <div class="gal-body">
+            <span class="gal-meta">策展 · 书店</span>
+            <h3>红色一片A阅读季</h3>
+            <p>把红色书籍与红色展签并置，读者在书架间完成一次颜色散步。</p>
+          </div>
+        </article>
+        <article class="gal-item" data-cat="fabric" data-keywords="织物 定制 红色一片A 纱线">
+          <img src="https://images.unsplash.com/photo-1524296244947-0e0c7d2df58a?auto=format&fit=crop&w=800&q=80" alt="红色一片A定制织物的红色纱线与织纹细节" loading="lazy" width="800" height="600">
+          <div class="gal-body">
+            <span class="gal-meta">织物 · 定制</span>
+            <h3>绯红系列织样</h3>
+            <p>十二种红在同一批纱线上拉开层次，供设计师逐块触摸确认。</p>
+          </div>
+        </article>
+        <article class="gal-item" data-cat="space" data-keywords="茶室 红色一片A 商业空间">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="红色一片A茶室项目中红色器物与木色桌面" loading="lazy" width="800" height="600">
+          <div class="gal-body">
+            <span class="gal-meta">空间 · 茶室</span>
+            <h3>一盏红，满室静</h3>
+            <p>只让器物承担红色，空间维持木色，安静里有一处焦点。</p>
+          </div>
+        </article>
+        <article class="gal-item" data-cat="exhibit" data-keywords="快闪 红色一片A 城市 活动">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="红色一片A城市快闪现场的红色灯带与人群" loading="lazy" width="800" height="600">
+          <div class="gal-body">
+            <span class="gal-meta">策展 · 快闪</span>
+            <h3>红色一片A城市驿站</h3>
+            <p>三天快闪，红色灯带沿街角折线延伸，夜里成为路人的路标。</p>
+          </div>
+        </article>
+        <article class="gal-item" data-cat="fabric" data-keywords="纸品 红色一片A 周边 印刷">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=80" alt="红色一片A纸品系列中的红色封面与手写标签" loading="lazy" width="800" height="600">
+          <div class="gal-body">
+            <span class="gal-meta">织物 · 纸品</span>
+            <h3>红色一片A手账本</h3>
+            <p>三种红色纸张混订，翻页时颜色缓慢变化，像一年四季的傍晚。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，换个关键词试试，或点击“全部”查看红色一片A的完整项目。</p>
+    </div>
+  </section>
+
+  <section id="story" class="alt" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Chronicle</span>
+        <h2 id="story-title">红色一片A纪事：颜色如何一点点发生</h2>
+        <p>品牌的时间线并不只有发布会。红色一片A把每一次打样、每一场对话、每一次返工都视作节点，因为它们共同决定了红色最终的样子。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11">2026 · 冬</time>
+          <h3>红色一片A年度观察发布</h3>
+          <p>发布本年度红调观察：城市居所中的红正在从点缀色转向背景色，柔雾红与砖红的使用频次明显上升。红色一片A据此调整了下一季织样的配比。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2025-06">2025 · 夏</time>
+          <h3>红色一片A城市展厅启用</h3>
+          <p>首个常设展厅在旧厂房改造的空间里启用，保留原始砖墙，让红色一片A的样品在粗粝肌理上呈现不同层次，预约制参观延续至今。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2023-03">2023 · 春</time>
+          <h3>红色一片A织物定制线成立</h3>
+          <p>与两家长期合作的织造工坊确认小批量定制流程，从选纱到成品控制在六周内，让独立设计师也能负担起步量。红色一片A的织物样本由此更丰富。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2018-09">2018 · 秋</time>
+          <h3>红色一片A品牌正式命名</h3>
+          <p>在布料工作室的墙上，一整面红色样本连成一片。团队决定以此命名品牌，红色一片A由此从一块布变成一套方法。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voices-title">与红色一片A相处过的人</h2>
+        <p>我们收集使用者与协作者的反馈，因为它们比任何描述都更接近真实。以下内容来自展厅留言与项目回访。</p>
+      </div>
+      <div class="interact">
+        <div class="quote-card">
+          <blockquote>“原本担心红色会让家显得太满，红色一片A给出的方案只动了一面侧墙。现在每天回家，那面墙像在替我留一盏灯。”</blockquote>
+          <cite>—— 住宅项目业主，杭州</cite>
+          <div class="action-row">
+            <button class="act" id="likeBtn" type="button" aria-pressed="false">♥ 喜欢 <span id="likeCount">128</span></button>
+            <button class="act" id="saveBtn" type="button" aria-pressed="false">☆ 收藏这条留言</button>
+            <button class="act" id="copyBtn" type="button">复制本页链接</button>
+            <button class="act" id="shareBtn" type="button">分享给朋友</button>
+          </div>
+        </div>
+        <div class="quote-card">
+          <blockquote>“红色一片A的展签写得很克制，没有替观众下结论。读者愿意停下来读，颜色才真正被看见。”</blockquote>
+          <cite>—— 独立书店主理人，上海</cite>
+          <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-soft)">如果你也有与红色一片A相处的故事，欢迎通过下方合作入口提交，我们会在核实后选登。</p>
+          <div class="action-row">
+            <button class="act" type="button" data-open-submit>投稿你的故事</button>
+            <button class="act" type="button" data-open-author>查看品牌主理人</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于红色一片A，常被问到的几件事</h2>
+        <p>以下回答覆盖咨询、定制与观展的高频问题。若仍有疑问，可在合作入口留言，我们会按顺序回复。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>红色一片A适合小户型吗？</summary>
+          <p>适合。红色一片A在小户型中通常建议采用局部策略：一面侧墙、一组软装或一件器物即可建立视觉重心，避免大面积铺陈带来压迫感。我们会根据采光与进深给出具体建议。</p>
+        </details>
+        <details class="faq">
+          <summary>红色一片A的织物定制起订量是多少？</summary>
+          <p>常规织样起订量为三十米，特殊工艺视纱线与后整理情况另议。红色一片A坚持小批量打样先行，确认手感与色差后再进入正式生产，减少返工与浪费。</p>
+        </details>
+        <details class="faq">
+          <summary>展厅参观需要预约吗？</summary>
+          <p>需要。红色一片A展厅采用预约制，以便为每组访客安排讲解与光线演示。可通过页面底部合作入口提交预约信息，我们会回复可用时段。</p>
+        </details>
+        <details class="faq">
+          <summary>红色一片A提供异地项目服务吗？</summary>
+          <p>提供。空间配色与策展服务可远程推进前期沟通，关键节点我们会到场确认光线与材质。异地项目的周期通常比本地多出一至两周。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2 id="contact-title">让红色一片A进入你的空间</h2>
+          <p>无论是一次展览、一间店铺，还是一面想重新安排的墙，都可以从这里开始。留下你的想法，红色一片A团队会在两个工作日内回应。</p>
+          <p class="contact-note">合作入口长期开放，投稿与预约共用同一表单。</p>
+        </div>
+        <div>
+          <button class="cta-btn" type="button" data-open-submit style="margin-bottom:.8rem">提交合作意向</button>
+          <button class="ghost-btn" type="button" data-open-author style="color:#fff;border-color:#fff;background:transparent">了解品牌主理人</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>红色一片A</h4>
+        <p style="font-size:.9rem;color:#d9bfc4;margin:0">绯野空间旗下红调美学品牌。以红色一片A为方法，为住宅、商业与文化空间提供配色、策展与织物定制服务。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#services">红色服务</a></li>
+          <li><a href="#works">红色作品</a></li>
+          <li><a href="#story">红色纪事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li><a href="#contact">合作与投稿入口</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li>展厅：预约制开放</li>
+          <li>回应时间：两个工作日内</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 红色一片A · 绯野空间 保留所有权利</span>
+      <span>红色一片A · 红调美学与空间叙事</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">合作与投稿入口</h3>
+    <form id="submitForm">
+      <div class="field">
+        <label for="sName">怎么称呼你</label>
+        <input id="sName" name="name" type="text" placeholder="姓名或品牌名" required>
+      </div>
+      <div class="field">
+        <label for="sContact">联系方式</label>
+        <input id="sContact" name="contact" type="text" placeholder="邮箱或手机号" required>
+      </div>
+      <div class="field">
+        <label for="sMsg">想聊的事</label>
+        <textarea id="sMsg" name="msg" rows="3" placeholder="例如：住宅客厅红色一片A配色咨询"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="ghost-btn" type="button" data-close>取消</button>
+        <button class="cta-btn" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">品牌主理人 · 林砚红</h3>
+    <p style="color:var(--ink-soft);font-size:.95rem">红色一片A品牌主理人，长期从事色彩研究与空间策展。相信颜色不是装饰，而是人与空间之间的语言。</p>
+    <p style="color:var(--ink-soft);font-size:.95rem">她带领红色一片A团队完成三十六个城市的红色主题展陈，并把每一次现场观察写进品牌的红调档案。</p>
+    <div class="modal-actions">
+      <button class="cta-btn" type="button" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 作品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('workSearch');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#workGrid .gal-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var catMatch = activeCat === 'all' || el.getAttribute('data-cat') === activeCat;
+      var kw = (el.getAttribute('data-keywords') || '') + ' ' + el.textContent;
+      var textMatch = !q || kw.toLowerCase().indexOf(q) > -1;
+      var show = catMatch && textMatch;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeCat = btn.getAttribute('data-cat');
+      chips.forEach(function(b){
+        var on = b === btn;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : Math.max(n - 1, 0);
+    toast(liked ? '已为这条留言点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏这条留言';
+    toast(saved ? '已收藏，可在稍后回看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); toast('链接已复制'); }
+      catch(e){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制'); }, fallback);
+    } else { fallback(); }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'红色一片A · 绯野空间', text:'红色一片A的品牌官方站', url:window.location.href})
+        .then(function(){ toast('分享成功'); })
+        .catch(function(){ toast('已取消分享'); });
+    } else {
+      toast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  function openModal(el){
+    el.classList.add('open');
+    var first = el.querySelector('input, textarea, button');
+    if(first) setTimeout(function(){ first.focus(); }, 50);
+  }
+  function closeModal(el){ el.classList.remove('open'); }
+  var submitModal = document.getElementById('submitModal');
+  var authorModal = document.getElementById('authorModal');
+
+  document.querySelectorAll('[data-open-submit]').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(submitModal); });
+  });
+  document.querySelectorAll('[data-open-author]').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(authorModal); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var m = b.closest('.modal-mask');
+      if(m) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('sName').value.trim();
+    var contact = document.getElementById('sContact').value.trim();
+    if(!name || !contact){
+      toast('请填写称呼与联系方式');
+      return;
+    }
+    this.reset();
+    closeModal(submitModal);
+    toast('已收到信息，红色一片A团队将尽快回复');
+  });
+})();
+</script>
+</body>
+</html>
